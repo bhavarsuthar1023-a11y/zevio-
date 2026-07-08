@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Zevio Interior's architectural and bespoke styling services. Use our interactive budget estimator to calculate costs instantly.">
+    <title>Services & Budget Estimator | Zevio Interior</title>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Zevio Interior Logo" onerror="this.style.display='none'">
+                <span>ZEVIO</span><span class="text-gold">INTERIOR</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="btn btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.8rem;">Book Consultation</a></li>
+            </ul>
+            <div class="menu-btn" id="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_kitchen_1783509542718.png');">
+        <div class="container">
+            <div class="page-header-content">
+                <span class="subtitle">What We Offer</span>
+                <h1>Services & Estimator</h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Services Grid -->
+    <section class="services-detail section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Bespoke Options</span>
+                <h2>Tailored Styling & Architecture</h2>
+                <p>We provide comprehensive design and build options, allowing you to select standard, premium, or ultra-luxury finishes.</p>
+            </div>
+            
+            <div class="grid-3" style="margin-bottom: 60px;">
+                <!-- Service Detail 1 -->
+                <div class="glass-panel">
+                    <div class="service-icon"><i class="fa-solid fa-bed"></i></div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Residential Styling</h3>
+                    <p style="margin-bottom: 1.5rem;">From initial layout sketches to fully stylized rooms. We design bedrooms, living areas, children's spaces, and modern bar spaces around your lifestyle.</p>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.9rem; color: var(--text-secondary);">
+                        <li><i class="fa-solid fa-check text-gold" style="margin-right: 0.5rem;"></i> Space Layout & Floorplans</li>
+                        <li><i class="fa-solid fa-check text-gold" style="margin-right: 0.5rem;"></i> Material & Palette Selection</li>
+                        <li><i class="fa-solid fa-check text-gold" style="margin-right: 0.5rem;"></i> Lighting & Acoustic Design</li>
+                    </ul>
+                </div>
+                <!-- Service Detail 2 -->
+                <div class="glass-panel">
+                    <div class="service-icon"><i class="fa-solid fa-store"></i></div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Commercial & Retail</h3>
+                    <p style="margin-bottom: 1.5rem;">High-impact workspaces, restaurants, and retail spaces designed to encourage workflow efficiency, optimize traffic, and state corporate luxury.</p>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.9rem; color: var(--text-secondary);">
+                        <li><i class="fa-solid fa-check text-gold" style="margin-right: 0.5rem;"></i> Brand Aesthetic Integration</li>
+                        <li><i class="fa-solid fa-check text-gold" style="margin-right: 0.5rem;"></i> High-Traffic Floor Layouts</li>
+                        <li><i class="fa-solid fa-check text-gold" style="margin-right: 0.5rem;"></i> Custom Front Desk & Boardrooms</li>
+                    </ul>
+                </div>
+                <!-- Service Detail 3 -->
+                <div class="glass-panel">
+                    <div class="service-icon"><i class="fa-solid fa-hammer"></i></div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Custom Carpentry</h3>
+                    <p style="margin-bottom: 1.5rem;">Our state-of-the-art carpentry warehouse shapes bespoke modular kitchens, double-height paneling, veneer media units, and dressing closets.</p>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.9rem; color: var(--text-secondary);">
+                        <li><i class="fa-solid fa-check text-gold" style="margin-right: 0.5rem;"></i> High-Grade Plywood & Hardwoods</li>
+                        <li><i class="fa-solid fa-check text-gold" style="margin-right: 0.5rem;"></i> Premium Soft-Close Hettich Hardware</li>
+                        <li><i class="fa-solid fa-check text-gold" style="margin-right: 0.5rem;"></i> Veneer, Acrylic & Lacquered Finishes</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Budget Estimator -->
+    <section class="pricing-section section-padding" id="estimator">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Budget Control</span>
+                <h2>Interactive Price Estimator</h2>
+                <p>Select your layout options, size details, and material quality tier to get an instant cost and timeline approximation.</p>
+            </div>
+            
+            <div class="calculator-wrapper">
+                <!-- Calculator Controls -->
+                <div class="calculator-controls">
+                    <!-- Control 1: Project Scope -->
+                    <div class="calc-group">
+                        <label>1. Select Space Type</label>
+                        <select id="calc-space-type">
+                            <option value="living-room">Living Room / Lounge</option>
+                            <option value="bedroom">Master Bedroom Suite</option>
+                            <option value="kitchen">Modular Kitchen</option>
+                            <option value="full-apartment" selected>Full Apartment (2-3 BHK)</option>
+                            <option value="villa">Luxury Villa / Penthouse</option>
+                            <option value="commercial">Commercial Office Space</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Control 2: Area Range -->
+                    <div class="calc-group">
+                        <div class="calc-range-header">
+                            <label>2. Approximate Carpet Area</label>
+                            <span class="calc-range-val"><span id="calc-area-display">1200</span> sq.ft.</span>
+                        </div>
+                        <input type="range" id="calc-area" min="100" max="5000" step="50" value="1200">
+                        <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem;">
+                            <span>100 sq.ft.</span>
+                            <span>5000 sq.ft.</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Control 3: Finishes/Quality Tier -->
+                    <div class="calc-group">
+                        <label>3. Select Material Finish Quality</label>
+                        <div class="radio-cards">
+                            <!-- Option Standard -->
+                            <label class="radio-card">
+                                <input type="radio" name="calc-tier" value="standard">
+                                <div class="radio-card-content">
+                                    <h4>Standard</h4>
+                                    <p>Clean & Functional</p>
+                                </div>
+                            </label>
+                            <!-- Option Premium -->
+                            <label class="radio-card">
+                                <input type="radio" name="calc-tier" value="premium" checked>
+                                <div class="radio-card-content">
+                                    <h4>Premium</h4>
+                                    <p>Luxury & Custom</p>
+                                </div>
+                            </label>
+                            <!-- Option Ultra Luxe -->
+                            <label class="radio-card">
+                                <input type="radio" name="calc-tier" value="luxe">
+                                <div class="radio-card-content">
+                                    <h4>Ultra Luxe</h4>
+                                    <p>Elite & Intelligent</p>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Calculator Results Box -->
+                <div class="calculator-results">
+                    <div class="results-card">
+                        <div class="results-header">
+                            <h3>Approximate Estimate</h3>
+                            <div class="price-display">₹<span id="calc-total">4,20,000</span>*</div>
+                            <p style="font-size: 0.8rem; color: var(--text-muted);">*Estimated base cost. Subject to site survey.</p>
+                        </div>
+                        
+                        <div class="calc-meta">
+                            <div>
+                                <span style="display:block; font-size:0.8rem; color:var(--text-muted);">Project Timeline</span>
+                                <strong id="calc-timeline" style="color:var(--text-primary);">45 - 60 Days</strong>
+                            </div>
+                            <div style="text-align: right;">
+                                <span style="display:block; font-size:0.8rem; color:var(--text-muted);">Est. Rates / sq.ft.</span>
+                                <strong id="calc-rate-display" style="color:var(--text-primary);">₹350</strong>
+                            </div>
+                        </div>
+                        
+                        <!-- Scope Checklist -->
+                        <div class="scope-list">
+                            <h4>Includes in this estimate:</h4>
+                            <ul id="calc-includes-list">
+                                <li><i class="fa-solid fa-circle-check"></i> Custom layout planning & moodboard drafts</li>
+                                <li><i class="fa-solid fa-circle-check"></i> Premium wood works (Veneer/Laminate finish)</li>
+                                <li><i class="fa-solid fa-circle-check"></i> High-performance soft close drawers</li>
+                                <li><i class="fa-solid fa-circle-check"></i> Integrated ambient LED light wiring</li>
+                                <li><i class="fa-solid fa-circle-check"></i> Modular kitchen setups with granite stone counter</li>
+                            </ul>
+                        </div>
+                        
+                        <button class="btn btn-primary" id="btn-calc-book" style="width: 100%;">Book Staging Survey</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="index.html" class="logo" style="margin-bottom: 1rem;">
+                    <span>ZEVIO</span><span class="text-gold">INTERIOR</span>
+                </a>
+                <p>High-end interior design and custom styling studio creating premium visual architectures since 2014.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services & Estimator</a></li>
+                    <li><a href="portfolio.html">Gallery & Style Quiz</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html">Residential Styling</a></li>
+                    <li><a href="services.html">Commercial Planning</a></li>
+                    <li><a href="services.html">Bespoke Furnishing</a></li>
+                    <li><a href="services.html">3D Rendering Walkthroughs</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>Reach Us</h4>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> 402, Signature Towers, DLF Phase 2, Gurugram, India</li>
+                    <li><i class="fa-solid fa-phone"></i> +91 98765 43210</li>
+                    <li><i class="fa-solid fa-envelope"></i> design@zeviointerior.com</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Zevio Interior. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive script file -->
+    <script src="script.js"></script>
+</body>
+</html>

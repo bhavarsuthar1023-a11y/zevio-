@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover our luxury portfolio. Filter through our residential, commercial, and modular projects, or take the interactive Style Quiz to find your design aesthetic.">
+    <title>Portfolio & Style Quiz | Zevio Interior</title>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Zevio Interior Logo" onerror="this.style.display='none'">
+                <span>ZEVIO</span><span class="text-gold">INTERIOR</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="btn btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.8rem;">Book Consultation</a></li>
+            </ul>
+            <div class="menu-btn" id="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_living_1783509485080.png');">
+        <div class="container">
+            <div class="page-header-content">
+                <span class="subtitle">Our Work</span>
+                <h1>Portfolio & Style Quiz</h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Style Quiz -->
+    <section class="quiz-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Design Discovery</span>
+                <h2>What is Your Interior Design Style?</h2>
+                <p>Not sure what design fits your personality? Take our 3-step visual style quiz to reveal your perfect interior aesthetic.</p>
+            </div>
+            
+            <div class="quiz-container glass-panel">
+                <!-- Progress bar -->
+                <div class="quiz-progress-bar">
+                    <div class="quiz-progress-fill" id="quiz-progress"></div>
+                </div>
+                
+                <!-- Form Wrapper for Quiz -->
+                <form id="style-quiz-form">
+                    
+                    <!-- Question 1: Color Palette -->
+                    <div class="quiz-step active" data-step="1">
+                        <h3 class="quiz-question">1. Which color scheme speaks to you?</h3>
+                        <div class="quiz-options">
+                            <label class="quiz-option">
+                                <input type="radio" name="q1" value="minimal" required>
+                                <div class="quiz-option-image-wrap">
+                                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_bedroom_1783509519522.png" alt="Muted, cream, and clean slate grey tones">
+                                </div>
+                                <span class="quiz-option-label">Clean Whites, Muted Creams & Soft Grey</span>
+                            </label>
+                            
+                            <label class="quiz-option">
+                                <input type="radio" name="q1" value="cozy">
+                                <div class="quiz-option-image-wrap">
+                                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/quiz_cozy_1783509590818.png" alt="Warm terracotta and earthy mustard colors">
+                                </div>
+                                <span class="quiz-option-label">Warm Teracotta, Mustard & Sage Earths</span>
+                            </label>
+                            
+                            <label class="quiz-option">
+                                <input type="radio" name="q1" value="industrial">
+                                <div class="quiz-option-image-wrap">
+                                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/quiz_industrial_1783509619208.png" alt="Steel and brick loft coloring">
+                                </div>
+                                <span class="quiz-option-label">Exposed Charcoal Iron, Brick & Tan Leather</span>
+                            </label>
+                            
+                            <label class="quiz-option">
+                                <input type="radio" name="q1" value="luxe">
+                                <div class="quiz-option-image-wrap">
+                                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_living_1783509485080.png" alt="Dark marble and gold elements">
+                                </div>
+                                <span class="quiz-option-label">Champagne Gold, Black Marble & Emerald</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 2: Lighting Style -->
+                    <div class="quiz-step" data-step="2">
+                        <h3 class="quiz-question">2. Select your ideal space lighting environment:</h3>
+                        <div class="quiz-options">
+                            <label class="quiz-option">
+                                <input type="radio" name="q2" value="minimal">
+                                <div class="quiz-option-image-wrap">
+                                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_bedroom_1783509519522.png" alt="Panoramic soft daylight">
+                                </div>
+                                <span class="quiz-option-label">Large windows flooded with soft, natural daylight</span>
+                            </label>
+                            
+                            <label class="quiz-option">
+                                <input type="radio" name="q2" value="cozy">
+                                <div class="quiz-option-image-wrap">
+                                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/quiz_cozy_1783509590818.png" alt="Soft floor lamps and ambient lighting">
+                                </div>
+                                <span class="quiz-option-label">Curated warm floor lamps and indirect amber glows</span>
+                            </label>
+                            
+                            <label class="quiz-option">
+                                <input type="radio" name="q2" value="industrial">
+                                <div class="quiz-option-image-wrap">
+                                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/quiz_industrial_1783509619208.png" alt="Edison bulbs and metal track heads">
+                                </div>
+                                <span class="quiz-option-label">Exposed Edison bulb lights and matte black track fixtures</span>
+                            </label>
+                            
+                            <label class="quiz-option">
+                                <input type="radio" name="q2" value="luxe">
+                                <div class="quiz-option-image-wrap">
+                                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_living_1783509485080.png" alt="Grand chandeliers and glowing LED panels">
+                                </div>
+                                <span class="quiz-option-label">Intricate cove LEDs and a grand brass pendant chandelier</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 3: Primary Texture -->
+                    <div class="quiz-step" data-step="3">
+                        <h3 class="quiz-question">3. What texture layer do you love the most?</h3>
+                        <div class="quiz-options">
+                            <label class="quiz-option">
+                                <input type="radio" name="q3" value="minimal">
+                                <div class="quiz-option-image-wrap">
+                                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_bedroom_1783509519522.png" alt="Organic linen and flat woven fabrics">
+                                </div>
+                                <span class="quiz-option-label">Organic textured linens and raw white oak panels</span>
+                            </label>
+                            
+                            <label class="quiz-option">
+                                <input type="radio" name="q3" value="cozy">
+                                <div class="quiz-option-image-wrap">
+                                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/quiz_cozy_1783509590818.png" alt="Thick knit wool and natural jute">
+                                </div>
+                                <span class="quiz-option-label">Thick braided wool, rattan, and natural jute weave</span>
+                            </label>
+                            
+                            <label class="quiz-option">
+                                <input type="radio" name="q3" value="industrial">
+                                <div class="quiz-option-image-wrap">
+                                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/quiz_industrial_1783509619208.png" alt="Distressed leather and rough microcement">
+                                </div>
+                                <span class="quiz-option-label">Saddle leather, cold steel surfaces, and microcement</span>
+                            </label>
+                            
+                            <label class="quiz-option">
+                                <input type="radio" name="q3" value="luxe">
+                                <div class="quiz-option-image-wrap">
+                                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_bedroom_1783509519522.png" alt="Opulent velvet and gold trims">
+                                </div>
+                                <span class="quiz-option-label">Plush heavy velvet, brass lines, and glossy marble</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Quiz Navigation Buttons -->
+                    <div class="quiz-nav-btns">
+                        <button type="button" class="btn btn-secondary" id="btn-quiz-prev" style="visibility: hidden;"><i class="fa-solid fa-arrow-left"></i> Previous</button>
+                        <button type="button" class="btn btn-primary" id="btn-quiz-next">Next <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </form>
+                
+                <!-- Results Output Card -->
+                <div id="quiz-results">
+                    <div class="results-image-box">
+                        <img id="results-img" src="" alt="Quiz Result Style Visual">
+                    </div>
+                    <span class="subtitle">Your Matched Design Style</span>
+                    <h3 id="results-title" style="font-size: 2.2rem; margin-top: 0.5rem; color: var(--accent-gold);">Japandi Modernist</h3>
+                    <p id="results-desc" style="max-width: 600px; margin: 1.5rem auto 2.5rem auto; font-size: 1.05rem;">You prefer clean, minimal layouts with lots of daylight and natural wood accents. Clean space makes you feel focused and calm.</p>
+                    <div style="display: flex; justify-content: center; gap: 1rem;">
+                        <button class="btn btn-secondary" id="btn-quiz-reset"><i class="fa-solid fa-rotate-left"></i> Retake Quiz</button>
+                        <a href="contact.html" class="btn btn-primary" id="btn-quiz-consult">Consult On This Style</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filterable Portfolio Gallery -->
+    <section class="portfolio-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Our Portfolio</span>
+                <h2>Completed Luxury Masterpieces</h2>
+                <p>Browse through our residential and commercial creations. Click any project to view details and photos.</p>
+            </div>
+            
+            <!-- Category Filters -->
+            <ul class="portfolio-filters">
+                <li><button class="filter-btn active" data-filter="all">All Work</button></li>
+                <li><button class="filter-btn" data-filter="living">Living Rooms</button></li>
+                <li><button class="filter-btn" data-filter="bedroom">Bedrooms</button></li>
+                <li><button class="filter-btn" data-filter="kitchen">Kitchens</button></li>
+                <li><button class="filter-btn" data-filter="commercial">Commercial</button></li>
+            </ul>
+            
+            <!-- Grid Container -->
+            <div class="portfolio-grid">
+                <!-- Item 1: Living -->
+                <div class="portfolio-item" data-category="living" data-title="The Golden Hearth" data-desc="Residential lounge in DLF Cybercity, Gurugram. Highlighted with brushed brass lining, white onyx fireplace backing, and luxury velvet lounges." data-img="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_living_1783509485080.png">
+                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_living_1783509485080.png" alt="Golden Hearth Lounge">
+                    <div class="portfolio-item-overlay">
+                        <h3>The Golden Hearth</h3>
+                        <p>Living Room</p>
+                        <div class="view-icon"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                </div>
+                <!-- Item 2: Bedroom -->
+                <div class="portfolio-item" data-category="bedroom" data-title="Velvet Shadow Suite" data-desc="Master suite built with dark acoustical headboard paneling, integrated copper fixtures, and a glass-enclosed walk-in closet." data-img="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_bedroom_1783509519522.png">
+                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_bedroom_1783509519522.png" alt="Velvet Shadow Master Suite">
+                    <div class="portfolio-item-overlay">
+                        <h3>Velvet Shadow Suite</h3>
+                        <p>Bedroom</p>
+                        <div class="view-icon"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                </div>
+                <!-- Item 3: Kitchen -->
+                <div class="portfolio-item" data-category="kitchen" data-title="Bespoke Marble Kitchen" data-desc="A chef's culinary dream with fully integrated high-end appliances, olive green moisture-resistant laminate panels, and a massive Calacatta gold marble waterfall island." data-img="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_kitchen_1783509542718.png">
+                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_kitchen_1783509542718.png" alt="Modular Marble Kitchen">
+                    <div class="portfolio-item-overlay">
+                        <h3>Bespoke Marble Kitchen</h3>
+                        <p>Kitchen</p>
+                        <div class="view-icon"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                </div>
+                <!-- Item 4: Commercial -->
+                <div class="portfolio-item" data-category="commercial" data-title="The Meridian Lounge" data-desc="Executive corporate workspace created for a high-end finance firm. Engineered with double-layered soundproof glass and rich walnut veneer layouts." data-img="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/quiz_industrial_1783509619208.png">
+                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/quiz_industrial_1783509619208.png" alt="Meridian Executive Lounge Office">
+                    <div class="portfolio-item-overlay">
+                        <h3>The Meridian Lounge</h3>
+                        <p>Commercial Office</p>
+                        <div class="view-icon"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                </div>
+                <!-- Item 5: Commercial -->
+                <div class="portfolio-item" data-category="commercial" data-title="Corporate Lobby Signature" data-desc="A grand entrance lobby welcoming employees. Finished with vertical fluted wood columns, grey terrazzo floor tiles, and cascading custom halo lighting." data-img="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_kitchen_1783509542718.png">
+                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_kitchen_1783509542718.png" alt="Sleek Corporate Entrance Lobby">
+                    <div class="portfolio-item-overlay">
+                        <h3>Corporate Lobby Signature</h3>
+                        <p>Commercial</p>
+                        <div class="view-icon"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                </div>
+                <!-- Item 6: Living / Dining -->
+                <div class="portfolio-item" data-category="living" data-title="Imperial Dining Room" data-desc="Designed for grand hosting. Complete with an 8-seater smoked glass table, leather chairs, and a custom bar unit with bronze mirror shelves." data-img="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/quiz_cozy_1783509590818.png">
+                    <img src="../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/quiz_cozy_1783509590818.png" alt="Imperial Dining Room Area">
+                    <div class="portfolio-item-overlay">
+                        <h3>Imperial Dining Room</h3>
+                        <p>Dining & Lounge</p>
+                        <div class="view-icon"><i class="fa-solid fa-expand"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal Overlay -->
+    <div class="lightbox" id="portfolio-lightbox">
+        <button class="lightbox-close" id="lightbox-close"><i class="fa-solid fa-xmark"></i></button>
+        <div class="lightbox-content">
+            <div class="lightbox-image-wrap">
+                <img id="lightbox-img" src="" alt="Full Scale Project Image">
+            </div>
+            <div class="lightbox-details">
+                <span class="subtitle" id="lightbox-cat">Category</span>
+                <h3 id="lightbox-title">Project Title</h3>
+                <p id="lightbox-desc">Project Description goes here.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="index.html" class="logo" style="margin-bottom: 1rem;">
+                    <span>ZEVIO</span><span class="text-gold">INTERIOR</span>
+                </a>
+                <p>High-end interior design and custom styling studio creating premium visual architectures since 2014.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services & Estimator</a></li>
+                    <li><a href="portfolio.html">Gallery & Style Quiz</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html">Residential Styling</a></li>
+                    <li><a href="services.html">Commercial Planning</a></li>
+                    <li><a href="services.html">Bespoke Furnishing</a></li>
+                    <li><a href="services.html">3D Rendering Walkthroughs</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>Reach Us</h4>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> 402, Signature Towers, DLF Phase 2, Gurugram, India</li>
+                    <li><i class="fa-solid fa-phone"></i> +91 98765 43210</li>
+                    <li><i class="fa-solid fa-envelope"></i> design@zeviointerior.com</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Zevio Interior. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive script file -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book a design consultation with Zevio Interior. Share your requirements, project scale, and schedule an appointment with our elite design leaders.">
+    <title>Contact Us & Book Consultation | Zevio Interior</title>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Zevio Interior Logo" onerror="this.style.display='none'">
+                <span>ZEVIO</span><span class="text-gold">INTERIOR</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="contact.html" class="btn btn-primary" style="padding: 0.5rem 1.2rem; font-size: 0.8rem;">Book Consultation</a></li>
+            </ul>
+            <div class="menu-btn" id="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('../../.gemini/antigravity-ide/brain/e3e5a7ba-d3c6-4b31-b76a-c8c84528090a/hero_kitchen_1783509542718.png');">
+        <div class="container">
+            <div class="page-header-content">
+                <span class="subtitle">Start Project</span>
+                <h1>Connect With Our Designers</h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Details & Form Wrapper -->
+    <section class="contact-section section-padding">
+        <div class="container contact-wrapper">
+            <!-- Left Info Panel -->
+            <div>
+                <span class="subtitle">Get in touch</span>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem; line-height: 1.2;">Let's Begin the Architecture of Luxury</h2>
+                <p>We are ready to schedule a design assessment of your site or outline initial blueprints in our luxury DLF Cybercity studio.</p>
+                
+                <div class="contact-info-list">
+                    <div class="contact-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Design Studio Address</h4>
+                            <p>402, Signature Towers, DLF Phase 2, Gurugram, India</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Direct Studio Line</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>Email Design Inquiry</h4>
+                            <p>design@zeviointerior.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Map Embed Placeholder -->
+                <div class="map-placeholder">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3508.0125866164284!2d77.06733227618991!3d28.47915579133469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d19119eb4a3c1%3A0xea8e48b813b5efcd!2sSignature%20Towers!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            
+            <!-- Right Form Panel -->
+            <div>
+                <div class="contact-form-card">
+                    <h3>Schedule Consultation</h3>
+                    
+                    <!-- Alert Success message -->
+                    <div class="alert-message alert-success" id="contact-success-msg">
+                        <i class="fa-solid fa-circle-check" style="margin-right: 0.5rem;"></i> Thank you! Your booking request was saved. Our Design Director will call you shortly.
+                    </div>
+                    
+                    <form id="consultation-form">
+                        <div class="form-group">
+                            <label for="contact-name">Full Name *</label>
+                            <input type="text" id="contact-name" placeholder="Enter your full name" required>
+                        </div>
+                        
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="contact-email">Email Address *</label>
+                                <input type="email" id="contact-email" placeholder="example@mail.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-phone">Phone Number *</label>
+                                <input type="tel" id="contact-phone" placeholder="+91 99999 99999" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="contact-space">Project Scope</label>
+                                <select id="contact-space">
+                                    <option value="living-room">Living Room Design</option>
+                                    <option value="bedroom">Master Bedroom Suite</option>
+                                    <option value="kitchen">Modular Kitchen Setup</option>
+                                    <option value="full-flat">Full Flat (2-3 BHK)</option>
+                                    <option value="luxe-villa">Luxury Villa / Mansion</option>
+                                    <option value="commercial">Commercial / Office Lounge</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-budget">Project Budget Tier</label>
+                                <select id="contact-budget">
+                                    <option value="below-5">Below ₹5 Lakhs</option>
+                                    <option value="5-15" selected>₹5 Lakhs - ₹15 Lakhs</option>
+                                    <option value="15-30">₹15 Lakhs - ₹30 Lakhs</option>
+                                    <option value="above-30">₹30 Lakhs+</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-desc">Describe your dream design style / vision</label>
+                            <textarea id="contact-desc" rows="4" placeholder="Let us know what layout, theme, or textures you prefer..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Submit Booking Request</button>
+                    </form>
+                </div>
+                
+                <!-- Booking list preview -->
+                <div class="booking-history" id="bookings-history-box" style="display: none;">
+                    <h4>Your Pending Site Consultations</h4>
+                    <div id="bookings-list-container">
+                        <!-- Bookings rendered here dynamically -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="index.html" class="logo" style="margin-bottom: 1rem;">
+                    <span>ZEVIO</span><span class="text-gold">INTERIOR</span>
+                </a>
+                <p>High-end interior design and custom styling studio creating premium visual architectures since 2014.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services & Estimator</a></li>
+                    <li><a href="portfolio.html">Gallery & Style Quiz</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html">Residential Styling</a></li>
+                    <li><a href="services.html">Commercial Planning</a></li>
+                    <li><a href="services.html">Bespoke Furnishing</a></li>
+                    <li><a href="services.html">3D Rendering Walkthroughs</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>Reach Us</h4>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> 402, Signature Towers, DLF Phase 2, Gurugram, India</li>
+                    <li><i class="fa-solid fa-phone"></i> +91 98765 43210</li>
+                    <li><i class="fa-solid fa-envelope"></i> design@zeviointerior.com</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Zevio Interior. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive script file -->
+    <script src="script.js"></script>
+</body>
+</html>
